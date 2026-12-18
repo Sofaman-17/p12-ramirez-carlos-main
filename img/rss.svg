@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="sans-serif" font-size="20" text-anchor="middle">
+  <rect width="640" height="220" fill="#e7f0f0"/>
+  <g fill="#0b6e69">
+    <rect x="30" y="70" width="150" height="80" rx="8"/>
+    <rect x="245" y="70" width="150" height="80" rx="8"/>
+    <rect x="460" y="70" width="150" height="80" rx="8"/>
+  </g>
+  <g fill="#ffffff">
+    <text x="105" y="117">Blog</text>
+    <text x="320" y="117">rss.xml</text>
+    <text x="535" y="117">Agregador</text>
+  </g>
+  <path d="M185 110h45M400 110h45" stroke="#1d2b34" stroke-width="4"/>
+  <path d="M228 102l14 8-14 8zM443 102l14 8-14 8z" fill="#1d2b34"/>
+</svg>

@@ -1,0 +1,11 @@
+:root { --tinta: #1d2b34; --acento: #0b6e69; --fondo: #f5f8f8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1.1rem/1.6 system-ui, sans-serif; color: var(--tinta); background: var(--fondo); }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 1.5rem; }
+header { border-bottom: 3px solid var(--acento); }
+h1, h2 { line-height: 1.2; }
+a { color: var(--acento); }
+article { background: #fff; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; border: 1px solid #d5e0e0; border-radius: 8px; }
+time { color: #52636d; font-size: .95rem; }
+img { max-width: 100%; height: auto; }
+code { background: #e7f0f0; padding: .1em .3em; border-radius: 4px; }

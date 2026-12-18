@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RSS y Atom: que las novedades vengan a ti | Apuntes de red</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="alternate" type="application/rss+xml" title="Apuntes de red (RSS)" href="https://sofaman-17.github.io/p12-ramirez-carlos/rss.xml">
+  <link rel="alternate" type="application/atom+xml" title="Apuntes de red (Atom)" href="https://sofaman-17.github.io/p12-ramirez-carlos/atom.xml">
+</head>
+<body>
+  <header><p><a href="../index.html">Apuntes de red</a></p></header>
+  <main>
+    <article>
+      <h1>RSS y Atom: que las novedades vengan a ti</h1>
+      <time datetime="2026-12-18">18 de diciembre de 2026</time>
+      <p>Un canal de sindicación es un archivo XML con la lista de novedades de una web. Un agregador lo consulta cada cierto tiempo y muestra lo nuevo.</p>
+      <img src="../img/rss.svg" alt="Esquema: el blog genera rss.xml y el agregador lo consulta">
+      <h2>Diferencias principales</h2>
+      <ul>
+        <li><strong>Estructura:</strong> RSS usa <code>channel</code> e <code>item</code>; Atom usa <code>feed</code> y <code>entry</code>.</li>
+        <li><strong>Fechas:</strong> RSS sigue el formato RFC 822; Atom, el RFC 3339.</li>
+        <li><strong>Identificador:</strong> en RSS es <code>guid</code>, opcional; en Atom es <code>id</code>, obligatorio.</li>
+      </ul>
+      <p>Casi todos los agregadores entienden los dos, así que este blog ofrece ambos.</p>
+    </article>
+  </main>
+</body>
+</html>
